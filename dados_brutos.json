@@ -1,0 +1,77 @@
+[
+  {
+    "palavra": "tampered",
+    "exemplos": [
+      "I could see immediately that the lock had been <b><span style='color:#003366'>tampered</span></b> with.",
+      "Tampering with pipelines could result in ruptures or fires.",
+      "She is charged with official misconduct and tampering with witnesses."
+    ],
+    "significados": [
+      {
+        "classe": "verb",
+        "ordem": 1,
+        "significado": "to touch or make changes to something that you should not, usually without enough knowledge of how it works or when you are trying to damage it:"
+      },
+      {
+        "classe": "verb",
+        "ordem": 2,
+        "significado": "to speak to and try to influence someone involved in a legal case:"
+      },
+      {
+        "classe": "verb",
+        "ordem": 3,
+        "significado": "to touch or change something without permission or without enough knowledge of how it works:"
+      },
+      {
+        "classe": "verb",
+        "ordem": 4,
+        "significado": "to touch or make changes to something when you should not, especially when this is illegal:"
+      }
+    ]
+  },
+  {
+    "palavra": "disclose",
+    "exemplos": [
+      "The company has <b><span style='color:#003366'>disclosed</span></b> profits of over £200 million.",
+      "[ + that ] The police have <b><span style='color:#003366'>disclosed</span></b> that two officers are under internal investigation.",
+      "Terms of the agreement were not <b><span style='color:#003366'>disclosed</span></b>."
+    ],
+    "significados": [
+      {
+        "classe": "verb",
+        "ordem": 1,
+        "significado": "to make something known publicly, or to show something that was hidden:"
+      },
+      {
+        "classe": "verb",
+        "ordem": 2,
+        "significado": "to give information to the public that was not previously known:"
+      },
+      {
+        "classe": "verb",
+        "ordem": 3,
+        "significado": "to give secret, private, or personal information because you must do so for financial, insurance, or legal reasons:"
+      }
+    ]
+  },
+  {
+    "palavra": "withstand",
+    "exemplos": [
+      "a bridge designed to <b><span style='color:#003366'>withstand</span></b> earthquakes",
+      "Our toys are designed to <b><span style='color:#003366'>withstand</span></b> the rough treatment of the average five-year-old.",
+      "The aircraft base is protected with specially designed shelters which are built to <b><span style='color:#003366'>withstand</span></b> ground and air attacks."
+    ],
+    "significados": [
+      {
+        "classe": "verb",
+        "ordem": 1,
+        "significado": "to be strong enough, or not be changed by something, or to oppose a person or thing successfully:"
+      },
+      {
+        "classe": "verb",
+        "ordem": 2,
+        "significado": "to receive without being changed or damaged by something powerful; bear:"
+      }
+    ]
+  }
+]
