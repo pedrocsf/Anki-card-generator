@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anki-french-cards"
+version = "1.0.0"
+description = "CLI generator for French Anki flashcards (.apkg) matching the local Français deck format"
+requires-python = ">=3.11"
+dependencies = [
+    "genanki>=0.13.1",
+    "requests>=2.31.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+anki-fr = "anki_french_cards.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
