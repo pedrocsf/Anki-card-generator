@@ -10,9 +10,12 @@
 [![Anki](https://img.shields.io/badge/Anki-.apkg_%7C_AnkiConnect-0284c7?style=flat-square)](#quick-start)
 [![Audio](https://img.shields.io/badge/TTS-French_MP3-0f172a?style=flat-square)](#card-format)
 [![Providers](https://img.shields.io/badge/Lexical-Google_%7C_Gemini_%7C_Claude_%7C_JSON-1d4ed8?style=flat-square)](#features)
-[![Architecture](https://img.shields.io/badge/Architecture-Clean_+_MVC-334155?style=flat-square)](#architecture)
 
-[Features](#features) · [Quick start](#quick-start) · [Card format](#card-format) · [Architecture](#architecture) · [Repository layout](#repository-layout)
+[Features](#features) · [Quick start](#quick-start) · [Card format](#card-format)
+
+<br />
+
+<img src="assets/cli-usage.png" alt="anki-fr CLI usage example showing a generated card" width="760" />
 
 </div>
 
@@ -61,38 +64,6 @@ Import structured entries from JSON (`--print-json-schema` prints a sample paylo
 | Side | Rendered output |
 |---|---|
 | **Front** | `Le <span style="color: rgb(0, 0, 255);"><strong>coût</strong></span> du voyage est très élevé. [sound:google-....mp3]` |
-| **Back** | `<strong>Le</strong> (<em>artigo definido masculino</em>): o`<br>`<strong>Coût</strong> (<em>substantivo masculino</em>): custo; preço`<br>`<strong>Du</strong> (<em>artigo contraído masculino</em>): do`<br>`<strong>Voyage</strong> (<em>substantivo masculino</em>): viagem`<br>`<strong>Est</strong> (<em>verbo irregular — infinitivo: être</em>): é; está`<br>`<strong>Très</strong> (<em>advérbio</em>): muito`<br>`<strong>Élevé</strong> (<em>adjetivo — feminino: élevée</em>): alto; elevado` |
+| **Back** | `<strong>Le</strong> (<em>masculine definite article</em>): the`<br>`<strong>Coût</strong> (<em>masculine noun</em>): cost; price`<br>`<strong>Du</strong> (<em>masculine contracted article</em>): of the`<br>`<strong>Voyage</strong> (<em>masculine noun</em>): trip; journey`<br>`<strong>Est</strong> (<em>irregular verb — infinitive: être</em>): is`<br>`<strong>Très</strong> (<em>adverb</em>): very`<br>`<strong>Élevé</strong> (<em>adjective — feminine: élevée</em>): high; elevated` |
 
-## Architecture
-
-```
-┌─────────────────────────── presentation (MVC) ────────────────────────────┐
-│  cli.py → CardGenerationController → TerminalCardGenerationView           │
-└────────────────────────────────────┬──────────────────────────────────────┘
-                                     │
-┌────────────────────────────────────▼──────────────────────────────────────┐
-│                                  domain                                   │
-│  Entities  : CardDraft, LexicalAnalysis, ExampleSentence, WordBreakdown   │
-│  Use cases : LoadInputTerms, GenerateCardFromTerm,                        │
-│              ExportAnkiPackage, PushCardsToAnkiConnect                    │
-└────────────────────────────────────▲──────────────────────────────────────┘
-                                     │
-┌────────────────────────────────────┴──────────────────────────────────────┐
-│                                   data                                    │
-│  Lexical   : GoogleTranslate, Gemini, Claude, Fallback, PrebuiltJson      │
-│  Delivery  : GoogleTtsAudio, GenankiApkgExporter, HttpAnkiConnect         │
-└───────────────────────────────────────────────────────────────────────────┘
-```
-
-## Repository layout
-
-```
-src/anki_french_cards/
-  cli.py                CLI parser, .env loader and dependency wiring
-  domain/               entities, exceptions, repository interfaces and use cases
-  data/                 Google/Gemini/Claude/JSON providers, Google TTS, .apkg and AnkiConnect
-  presentation/         MVC controller and terminal view
-tests/                  unit and integration tests for domain, data and presentation
-pyproject.toml          package metadata and `anki-fr` console script
-.env.example            optional API key variables for Gemini and Claude
-```
+*Example shown in English for readability; generated cards output grammatical classes and meanings in Portuguese.*
